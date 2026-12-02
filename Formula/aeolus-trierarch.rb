@@ -1,28 +1,28 @@
 class AeolusTrierarch < Formula
   desc "Crews the ships of an Aeolus fleet on this machine"
   homepage "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch"
-  version "0.48.0"
+  version "0.49.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.48.0/aeolus-trierarch-darwin-arm64"
-      sha256 "415e20ce995d80555c6dad6a6a861a639a4143cc2cfff84cd528304b422244a6"
+      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.49.0/aeolus-trierarch-darwin-arm64"
+      sha256 "a6bb2fc98c601918d40778ede1948068a0bb4f553afc9eebe6892dc07d3b330e"
     end
     on_intel do
-      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.48.0/aeolus-trierarch-darwin-amd64"
-      sha256 "f927205dbadffe61fc0cd0140f0ebd269552ed1caf600186d88386549923b28f"
+      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.49.0/aeolus-trierarch-darwin-amd64"
+      sha256 "71084b01e248ffcb129310d6054d32f633681efcdbcdfed6d7acf28f1224c524"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.48.0/aeolus-trierarch-linux-arm64"
-      sha256 "9b255e1f3a44d1413ffe94aac26985781f3892941ce53ad0f87ad2dbd7fcc276"
+      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.49.0/aeolus-trierarch-linux-arm64"
+      sha256 "bf29b61486ddfe1e8a88afa497253fd542a55e2ca86680da6379493b8ff6d3b7"
     end
     on_intel do
-      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.48.0/aeolus-trierarch-linux-amd64"
-      sha256 "c2db69882b33e08cf7e7625f4a89962e43c3ec06d5456440b6aeb5e84efc0337"
+      url "https://github.com/ThomasHendrickx/aeolus-fleet-trierarch/releases/download/v0.49.0/aeolus-trierarch-linux-amd64"
+      sha256 "8f98b1131baa5990c1704ac99967221088e8afa0bb546e57310fa9a74499f3bb"
     end
   end
 
